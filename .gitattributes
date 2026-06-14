@@ -1,2 +1,2 @@
-# Screen recording exceeds GitHub's 100 MB per-file limit — use Git LFS
-docs/demo.mp4 filter=lfs diff=lfs merge=lfs -text
+# Large demo videos — keep locally; do not commit webm over 100 MB
+docs/demo.webm

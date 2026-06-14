@@ -25,15 +25,6 @@ Full walkthrough: **Home → Categories → Wishlist → More** (store contact, 
 
 [▶ Watch demo video](docs/demo.mp4)
 
-The demo video is ~101 MB. Before pushing to GitHub, install [Git LFS](https://git-lfs.github.com/) (required — file exceeds GitHub's 100 MB limit):
-
-```bash
-brew install git-lfs   # macOS
-git lfs install
-```
-
-`.gitattributes` already tracks `docs/demo.mp4` via LFS.
-
 ## Screenshots
 
 | Home | Categories | Wishlist |
