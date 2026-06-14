@@ -23,7 +23,7 @@ A modern **electronics catalog Android app** built with Kotlin, Jetpack Compose,
 
 Full walkthrough: **Home → Categories → Wishlist → More** (store contact, Call, WhatsApp).
 
-[▶ Watch demo video](docs/demo.webm)
+[▶ Watch demo video](docs/demo.mp4)
 
 The demo video is ~101 MB. Before pushing to GitHub, install [Git LFS](https://git-lfs.github.com/) (required — file exceeds GitHub's 100 MB limit):
 
@@ -32,7 +32,7 @@ brew install git-lfs   # macOS
 git lfs install
 ```
 
-`.gitattributes` already tracks `docs/demo.webm` via LFS.
+`.gitattributes` already tracks `docs/demo.mp4` via LFS.
 
 ## Screenshots
 
@@ -96,7 +96,7 @@ ElectroHub/
 ├── bulk-upload/            # CSV → Firestore upload scripts
 ├── firebase/               # Firestore & Storage security rules
 ├── docs/
-│   ├── demo.webm             # App walkthrough video (Git LFS)
+│   ├── demo.mp4             # App walkthrough video (Git LFS)
 │   └── screenshots/          # README showcase PNGs
 ├── SECURITY.md             # Secrets, API keys, GitHub upload checklist
 ├── PRE_LAUNCH_CHECKLIST.md # Play Store launch checklist
