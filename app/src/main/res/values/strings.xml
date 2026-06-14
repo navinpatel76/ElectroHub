@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ElectroHub</string>
+    <!-- Add your Google Maps API key for the in-app Store Locator map -->
+    <string name="google_maps_key" translatable="false"></string>
+
+    <!-- Demo store contact — used when Remote Config phone/WhatsApp are empty -->
+    <string name="default_store_phone" translatable="false">+919876543210</string>
+    <string name="default_store_whatsapp" translatable="false">919876543210</string>
+</resources>

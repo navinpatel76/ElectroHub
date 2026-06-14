@@ -1,0 +1,15 @@
+{
+  "name": "electrohub",
+  "private": true,
+  "description": "ElectroHub — Firebase rules deploy scripts",
+  "scripts": {
+    "firebase": "npx firebase-tools",
+    "firebase:login": "npx firebase-tools login",
+    "firebase:deploy:rules": "npx firebase-tools deploy --only firestore:rules,storage",
+    "firebase:deploy:firestore": "npx firebase-tools deploy --only firestore:rules",
+    "firebase:deploy:storage": "npx firebase-tools deploy --only storage"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.35.1"
+  }
+}

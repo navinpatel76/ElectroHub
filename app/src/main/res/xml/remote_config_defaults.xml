@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<defaultsMap>
+    <entry>
+        <key>store_name</key>
+        <value>ElectroHub</value>
+    </entry>
+    <entry>
+        <key>store_address</key>
+        <value>123 MG Road, Ahmedabad, Gujarat 380009</value>
+    </entry>
+    <entry>
+        <key>phone_number</key>
+        <value>+919876543210</value>
+    </entry>
+    <entry>
+        <key>whatsapp_number</key>
+        <value>919876543210</value>
+    </entry>
+    <entry>
+        <key>email</key>
+        <value>hello@electrohub.example.com</value>
+    </entry>
+    <entry>
+        <key>store_hours</key>
+        <value>Mon–Sat: 10 AM – 8 PM</value>
+    </entry>
+    <entry>
+        <key>map_latitude</key>
+        <value>23.0225</value>
+    </entry>
+    <entry>
+        <key>map_longitude</key>
+        <value>72.5714</value>
+    </entry>
+    <entry>
+        <key>social_instagram</key>
+        <value></value>
+    </entry>
+    <entry>
+        <key>social_facebook</key>
+        <value></value>
+    </entry>
+    <entry>
+        <key>about_story</key>
+        <value>ElectroHub is your neighborhood electronics destination — browse the latest mobiles, laptops, TVs, appliances, and accessories in one place. Visit our showroom to compare models and get expert advice before you buy.</value>
+    </entry>
+    <entry>
+        <key>years_in_business</key>
+        <value>10+ years serving our community</value>
+    </entry>
+    <entry>
+        <key>store_specialties</key>
+        <value>Mobiles · Laptops · Smart TVs · Home Appliances · Audio · Accessories</value>
+    </entry>
+    <entry>
+        <key>privacy_policy_url</key>
+        <value>https://electrohub.example.com/privacy</value>
+    </entry>
+</defaultsMap>

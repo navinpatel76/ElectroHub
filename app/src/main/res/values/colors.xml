@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF6C5CE7</color>
+    <color name="brand_secondary">#FFFF8A65</color>
+    <color name="background">#FFFAF8FF</color>
+    <color name="card_white">#FFFFFFFF</color>
+    <color name="sale_red">#FFFF6B6B</color>
+
+    <!-- Legacy aliases -->
+    <color name="electric_blue">@color/brand_primary</color>
+    <color name="amber_accent">#FFFBBF24</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

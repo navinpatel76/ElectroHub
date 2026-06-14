@@ -1,0 +1,2 @@
+# Screen recording exceeds GitHub's 100 MB per-file limit — use Git LFS
+docs/demo.webm filter=lfs diff=lfs merge=lfs -text

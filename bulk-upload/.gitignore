@@ -1,0 +1,6 @@
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+*firebase-adminsdk*.json
+node_modules/
+upload-log.txt
+images/

@@ -1,0 +1,62 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+/app/build/
+/app/release/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# IDE
+.idea/
+*.hprof
+
+# Signing secrets — NEVER commit
+*.jks
+*.keystore
+keystore.properties
+
+# Firebase client config — download from Firebase Console
+google-services.json
+app/google-services.json
+
+# Firebase Admin SDK — NEVER commit (bulk-upload scripts)
+serviceAccountKey.json
+**/serviceAccountKey.json
+*-firebase-adminsdk-*.json
+*firebase-adminsdk*.json
+
+# Firebase project binding (copy from .firebaserc.example)
+.firebaserc
+
+# Environment / secrets
+.env
+.env.*
+
+# Build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin / Java
+*.class
+*.log
+
+# Firebase local emulator data
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Node (Firebase CLI + bulk-upload)
+node_modules/
+bulk-upload/node_modules/
+bulk-upload/upload-log.txt
+bulk-upload/images/

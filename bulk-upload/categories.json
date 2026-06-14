@@ -1,0 +1,44 @@
+[
+  {
+    "id": "mobiles",
+    "name": "Mobiles",
+    "iconUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=80",
+    "bannerUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80",
+    "displayOrder": 1
+  },
+  {
+    "id": "laptops",
+    "name": "Laptops",
+    "iconUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&q=80",
+    "bannerUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80",
+    "displayOrder": 2
+  },
+  {
+    "id": "tvs",
+    "name": "TVs",
+    "iconUrl": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400&q=80",
+    "bannerUrl": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=800&q=80",
+    "displayOrder": 3
+  },
+  {
+    "id": "appliances",
+    "name": "Appliances",
+    "iconUrl": "https://images.unsplash.com/photo-1631545806609-9c1b1a0a6f33?w=400&q=80",
+    "bannerUrl": "https://images.unsplash.com/photo-1631545806609-9c1b1a0a6f33?w=800&q=80",
+    "displayOrder": 4
+  },
+  {
+    "id": "audio",
+    "name": "Audio",
+    "iconUrl": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=400&q=80",
+    "bannerUrl": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&q=80",
+    "displayOrder": 5
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "iconUrl": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400&q=80",
+    "bannerUrl": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=800&q=80",
+    "displayOrder": 6
+  }
+]

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <!-- Skip Crashlytics settings fetch during local development -->
+        <meta-data
+            android:name="firebase_crashlytics_collection_enabled"
+            android:value="false"
+            tools:replace="android:value" />
+
+        <!-- Reduce background Firebase network calls in debug -->
+        <meta-data
+            android:name="firebase_analytics_collection_deactivated"
+            android:value="true"
+            tools:replace="android:value" />
+    </application>
+
+</manifest>
